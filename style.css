@@ -1,0 +1,90 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1a1a1a; /* Cinza Escuro Industrial */
+    color: #e0e0e0;
+    font-family: 'Courier New', Courier, monospace; /* Fonte Monoespaçada */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #1a252f; /* Azul Marinho Escuro */
+    padding: 25px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+    border-top: 5px solid #2980b9;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #34495e;
+    padding-bottom: 15px;
+}
+
+h1, h2, h3 { color: #ecf0f1; margin-bottom: 10px; }
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 4px;
+    border: 1px solid #7f8c8d;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+}
+
+input, select {
+    background-color: #bdc3c7;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+button {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+button:hover { background-color: #3498db; }
+button:disabled, select:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.card {
+    background-color: #2c3e50;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+    border-left: 4px solid #3498db;
+}
+
+.oculto { display: none; }
+.status-texto { margin-top: 10px; font-style: italic; }
+
+.visor {
+    font-size: 1.2rem;
+    padding: 20px;
+    text-align: center;
+    background: #111;
+    border-radius: 4px;
+    border: 1px solid #555;
+    margin-top: 10px;
+}
+
+/* Classes dinâmicas para manipulação via JavaScript */
+.erro { color: #e74c3c; font-weight: bold; margin-top: 5px; }
+.normal { color: #2ecc71; }
+.alerta { color: #f39c12; }
+.perigo { color: #e74c3c; font-weight: bold; }
